@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "scriptBreakdown": "تحليل النص",
+    "characterPrep": "بناء الشخصية",
+    "scenePartner": "شريك التمرين",
+    "rehearsal": "التدريبات",
+    "newProject": "مشروع جديد"
+  },
+  "landing": {
+    "hero": {
+      "tagline": "مدربك في التمثيل بالذكاء الاصطناعي",
+      "title": "ابني شخصيات",
+      "titleHighlight": "بتتنفس وبتحس",
+      "subtitle": "الرفيق الرقمي الأمثل للممثلين، متبني على احترام حقيقي للفن. بتقنية الذكاء الاصطناعي وبوحي من ستانيسلافسكي.",
+      "cta": "ابدأ رحلتك",
+      "ctaSecondary": "شوف الديمو"
+    },
+    "modules": {
+      "title": "أربع أدوات. رحلة متكاملة.",
+      "breakdown": {
+        "title": "تحليل النص",
+        "desc": "الذكاء الاصطناعي بيستخرج الشخصيات والأهداف والنبضات العاطفية والكلام اللي مش متقال من أي نص."
+      },
+      "character": {
+        "title": "بناء الشخصية",
+        "desc": "رحلة إرشادية من 7 مراحل لبناء سيرة حياة كاملة وملف شخصية ثلاثي الأبعاد."
+      },
+      "scene": {
+        "title": "شريك المشهد",
+        "desc": "اتدرب مع شريك ذكاء اصطناعي بيمثل كل الشخصيات التانية بحالات عاطفية تختارها."
+      },
+      "rehearsal": {
+        "title": "لوحة التدريب",
+        "desc": "تابع تقدمك في التحضير، احفظ ملاحظاتك، وادير كل مشاريعك في مكان واحد."
+      }
+    },
+    "forWho": {
+      "title": "اتبنى للفن",
+      "students": "طلاب التمثيل",
+      "studentsDesc": "معاهد، كليات، جامعات",
+      "professionals": "ممثلين محترفين",
+      "professionalsDesc": "مسرح، سينما، تليفزيون",
+      "coaches": "مدربي التمثيل",
+      "coachesDesc": "مدرسين ودراماتورجيين",
+      "companies": "فرق المسرح",
+      "companiesDesc": "مخرجين وفرق الإنتاج"
+    },
+    "methodology": {
+      "title": "متجذر في المنهجية",
+      "subtitle": "كل ميزة بتحترم الطرق الأساسية للفن.",
+      "stanislavski": "نظام ستانيسلافسكي",
+      "meisner": "تقنية ميسنر",
+      "chekhov": "مايكل تشيخوف",
+      "method": "التمثيل بالطريقة"
+    }
+  },
+  "scriptBreakdown": {
+    "title": "تحليل النص",
+    "subtitle": "ارفع أو الصق نصك — الذكاء الاصطناعي بيستخرج كل حاجة محتاجها.",
+    "inputLabel": "نص المسرحية",
+    "inputPlaceholder": "الصق نصك هنا، أو ارفع ملف PDF أو DOCX...",
+    "uploadButton": "ارفع ملف",
+    "analyzeButton": "حلل النص",
+    "analyzing": "بيحلل...",
+    "tabs": {
+      "characters": "الشخصيات",
+      "scenes": "المشاهد",
+      "analysis": "التحليل",
+      "export": "تصدير"
+    },
+    "characters": {
+      "title": "الشخصيات",
+      "relationships": "خريطة العلاقات"
+    },
+    "scenes": {
+      "title": "المشاهد",
+      "objective": "الهدف",
+      "conflict": "الصراع",
+      "emotionalBeat": "النبضة العاطفية",
+      "subtext": "ما تحت النص"
+    },
+    "analysis": {
+      "givenCircumstances": "الظروف المعطاة",
+      "who": "مين",
+      "what": "إيه",
+      "where": "فين",
+      "when": "إمتى",
+      "why": "ليه",
+      "props": "الأدوات والديكور",
+      "rehearsalNotes": "اقتراحات البروفة"
+    }
+  },
+  "characterPrep": {
+    "title": "بناء الشخصية",
+    "subtitle": "ابني شخصيتك من الداخل للبرا.",
+    "newCharacter": "شخصية جديدة",
+    "characterName": "اسم الشخصية",
+    "scriptTitle": "العرض / النص",
+    "stages": {
+      "title": "مراحل الحياة",
+      "preBirth": "قبل الولادة",
+      "childhood": "الطفولة",
+      "schoolLife": "حياة المدرسة",
+      "adolescence": "المراهقة",
+      "earlyAdulthood": "الشباب الأول",
+      "maturity": "النضج الكامل",
+      "animal": "الحيوان"
+    },
+    "dimensions": {
+      "title": "الأبعاد الثلاثة",
+      "physical": "المادي",
+      "social": "الاجتماعي",
+      "psychological": "النفسي"
+    },
+    "dossier": {
+      "title": "ملف الشخصية",
+      "export": "تصدير الملف",
+      "print": "طباعة"
+    },
+    "aiGuide": "المرشد الذكي",
+    "yourNotes": "ملاحظاتك",
+    "generateWithAI": "اولد بالذكاء الاصطناعي",
+    "aiThinking": "بيفكر..."
+  },
+  "scenePartner": {
+    "title": "شريك المشهد",
+    "subtitle": "اتدرب مع شريك المشهد الذكي.",
+    "setup": {
+      "title": "جهز مشهدك",
+      "uploadScene": "ارفع أو الصق المشهد",
+      "yourCharacter": "انت بتمثل",
+      "selectCharacter": "اختار شخصيتك",
+      "otherCharacters": "الشخصيات التانية",
+      "emotion": "الحالة العاطفية",
+      "startRehearsal": "ابدأ البروفة"
+    },
+    "emotions": {
+      "angry": "زعلان/غاضب",
+      "sad": "حزين",
+      "sarcastic": "ساخر",
+      "nervous": "متوتر",
+      "cold": "بارد",
+      "loving": "محب",
+      "desperate": "يائس",
+      "manipulative": "متلاعب",
+      "joyful": "فرحان",
+      "broken": "منكسر"
+    },
+    "rehearsal": {
+      "yourLine": "قول سطرك...",
+      "sendLine": "إرسال",
+      "endSession": "خلص الجلسة",
+      "aiThinking": "في الشخصية..."
+    },
+    "feedback": {
+      "title": "تقييم الجلسة",
+      "pacing": "الإيقاع",
+      "emotionalConsistency": "الاتساق العاطفي",
+      "subtextMoments": "فرص ما تحت النص",
+      "suggestions": "اقتراحات لخيارات أقوى"
+    }
+  },
+  "rehearsal": {
+    "title": "لوحة التدريب",
+    "subtitle": "مشاريعك وتقدمك وملاحظاتك.",
+    "projects": "المشاريع",
+    "sessions": "الجلسات",
+    "notes": "الملاحظات",
+    "noProjects": "مفيش مشاريع لسه. ابدأ بتحليل نص.",
+    "progress": "تقدم التحضير",
+    "lastSession": "آخر جلسة",
+    "addNote": "أضف ملاحظة",
+    "journal": "يوميات الممثل"
+  },
+  "common": {
+    "save": "احفظ",
+    "cancel": "إلغاء",
+    "delete": "احذف",
+    "edit": "عدل",
+    "back": "رجوع",
+    "next": "التالي",
+    "done": "خلاص",
+    "loading": "بيتحمل...",
+    "error": "في حاجة غلط. حاول تاني.",
+    "copy": "نسخ",
+    "copied": "اتنسخ!",
+    "export": "تصدير",
+    "language": "اللغة",
+    "darkMode": "الوضع الداكن"
+  }
+}

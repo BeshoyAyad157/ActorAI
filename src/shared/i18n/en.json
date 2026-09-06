@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "home": "Home",
+    "scriptBreakdown": "Script Breakdown",
+    "characterPrep": "Character Prep",
+    "scenePartner": "Scene Partner",
+    "rehearsal": "Rehearsal",
+    "newProject": "New Project"
+  },
+  "landing": {
+    "hero": {
+      "tagline": "Your AI Acting Coach",
+      "title": "Craft Characters That",
+      "titleHighlight": "Live & Breathe",
+      "subtitle": "The ultimate digital companion for actors, built with deep respect for the craft. Powered by AI, guided by Stanislavski.",
+      "cta": "Start Your Journey",
+      "ctaSecondary": "Watch Demo"
+    },
+    "modules": {
+      "title": "Four Tools. One Complete Journey.",
+      "breakdown": {
+        "title": "Script Breakdown",
+        "desc": "AI extracts characters, objectives, emotional beats, subtext, and given circumstances from any script."
+      },
+      "character": {
+        "title": "Character Preparation",
+        "desc": "A guided 7-stage journey to build a complete character biography and three-dimensional dossier."
+      },
+      "scene": {
+        "title": "AI Scene Partner",
+        "desc": "Rehearse with an AI partner that plays all other characters with selectable emotional states."
+      },
+      "rehearsal": {
+        "title": "Rehearsal Dashboard",
+        "desc": "Track your preparation progress, save notes, and manage all your projects in one place."
+      }
+    },
+    "forWho": {
+      "title": "Built For The Craft",
+      "students": "Acting Students",
+      "studentsDesc": "Conservatories, institutes, universities",
+      "professionals": "Professional Actors",
+      "professionalsDesc": "Theater, film, television",
+      "coaches": "Acting Coaches",
+      "coachesDesc": "Teachers and dramaturges",
+      "companies": "Theater Companies",
+      "companiesDesc": "Directors and production teams"
+    },
+    "methodology": {
+      "title": "Rooted in Methodology",
+      "subtitle": "Every feature respects the foundational methods of the craft.",
+      "stanislavski": "Stanislavski System",
+      "meisner": "Meisner Technique",
+      "chekhov": "Michael Chekhov",
+      "method": "Method Acting"
+    }
+  },
+  "scriptBreakdown": {
+    "title": "Script Breakdown",
+    "subtitle": "Upload or paste your script — AI extracts everything you need.",
+    "inputLabel": "Script Text",
+    "inputPlaceholder": "Paste your script here, or upload a PDF/DOCX file...",
+    "uploadButton": "Upload File",
+    "analyzeButton": "Analyze Script",
+    "analyzing": "Analyzing...",
+    "tabs": {
+      "characters": "Characters",
+      "scenes": "Scenes",
+      "analysis": "Analysis",
+      "export": "Export"
+    },
+    "characters": {
+      "title": "Characters",
+      "relationships": "Relationships Map"
+    },
+    "scenes": {
+      "title": "Scenes",
+      "objective": "Objective",
+      "conflict": "Conflict",
+      "emotionalBeat": "Emotional Beat",
+      "subtext": "Subtext"
+    },
+    "analysis": {
+      "givenCircumstances": "Given Circumstances",
+      "who": "WHO",
+      "what": "WHAT",
+      "where": "WHERE",
+      "when": "WHEN",
+      "why": "WHY",
+      "props": "Props & Set Elements",
+      "rehearsalNotes": "Rehearsal Suggestions"
+    }
+  },
+  "characterPrep": {
+    "title": "Character Preparation",
+    "subtitle": "Build your character from the inside out.",
+    "newCharacter": "New Character",
+    "characterName": "Character Name",
+    "scriptTitle": "Script / Production",
+    "stages": {
+      "title": "Life Stages",
+      "preBirth": "Pre-Birth",
+      "childhood": "Childhood",
+      "schoolLife": "School Life",
+      "adolescence": "Adolescence",
+      "earlyAdulthood": "Early Adulthood",
+      "maturity": "Full Maturity",
+      "animal": "The Animal"
+    },
+    "dimensions": {
+      "title": "Three Dimensions",
+      "physical": "Physical",
+      "social": "Social",
+      "psychological": "Psychological"
+    },
+    "dossier": {
+      "title": "Character Dossier",
+      "export": "Export Dossier",
+      "print": "Print"
+    },
+    "aiGuide": "AI Guide",
+    "yourNotes": "Your Notes",
+    "generateWithAI": "Generate with AI",
+    "aiThinking": "Thinking..."
+  },
+  "scenePartner": {
+    "title": "Scene Partner",
+    "subtitle": "Rehearse with your AI scene partner.",
+    "setup": {
+      "title": "Setup Your Scene",
+      "uploadScene": "Upload or paste the scene",
+      "yourCharacter": "You are playing",
+      "selectCharacter": "Select your character",
+      "otherCharacters": "Other characters",
+      "emotion": "Emotional state",
+      "startRehearsal": "Start Rehearsal"
+    },
+    "emotions": {
+      "angry": "Angry",
+      "sad": "Sad",
+      "sarcastic": "Sarcastic",
+      "nervous": "Nervous",
+      "cold": "Cold",
+      "loving": "Loving",
+      "desperate": "Desperate",
+      "manipulative": "Manipulative",
+      "joyful": "Joyful",
+      "broken": "Broken"
+    },
+    "rehearsal": {
+      "yourLine": "Your line...",
+      "sendLine": "Send",
+      "endSession": "End Session",
+      "aiThinking": "In character..."
+    },
+    "feedback": {
+      "title": "Session Feedback",
+      "pacing": "Pacing",
+      "emotionalConsistency": "Emotional Consistency",
+      "subtextMoments": "Subtext Opportunities",
+      "suggestions": "Suggestions for Stronger Choices"
+    }
+  },
+  "rehearsal": {
+    "title": "Rehearsal Dashboard",
+    "subtitle": "Your projects, progress, and notes.",
+    "projects": "Projects",
+    "sessions": "Sessions",
+    "notes": "Notes",
+    "noProjects": "No projects yet. Start by breaking down a script.",
+    "progress": "Preparation Progress",
+    "lastSession": "Last Session",
+    "addNote": "Add Note",
+    "journal": "Actor's Journal"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "export": "Export",
+    "language": "Language",
+    "darkMode": "Dark Mode"
+  }
+}
